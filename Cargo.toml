@@ -1,0 +1,23 @@
+[package]
+name = "xio-pwn"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Extended Input & Output for Pwnable"
+license = "MIT"
+repository = "https://github.com/bschxn/XIO"
+readme = "README.md"
+keywords = ["pwn", "ctf", "exploit", "cli", "pwnable"]
+categories = ["command-line-utilities"]
+include = ["/src", "/tests", "/README.md", "/SPEC.md", "/LICENSE"]
+
+[[bin]]
+name = "xio"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"
+
+[profile.release]
+lto = true
+strip = true
